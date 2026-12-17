@@ -22,7 +22,7 @@ library(tibble)
 # Overview
  * Fully qualified Chartered Management Accountant (ACMA, CGMA).
  * Master's in Accounting and Finance (Distinction).
- * Special interest in R statistical programming, RShiny dashboards, data analysis and visualisation.
+ * Interests in R statistical programming, RShiny dashboards, data analysis and visualisation.
 
 # Education
 
