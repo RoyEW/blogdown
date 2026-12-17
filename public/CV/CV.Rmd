@@ -83,6 +83,8 @@ tribble(
 ```{r}
  tribble(
    ~ Degree, ~ Year, ~ Institution, ~ Where,
+   "2025", "R Shiny dashboard web application hosted on AWS", 'Molten salts research tools and database in collaboration with the General Atomics Center for Transformational Nuclear Technologies of University of South Carolina. Publication: J.A. Wilson, R.E. Wilson, L.M. Eaton, E.L. Baker, Z.K. Gardiner, J. Paz Soldan Palma, J. Schorne-Pinto, P. Wisesa, T.M. Besmann, "MOLTSA: An R Shiny Platform for Molten-Salt Thermochemical Data Management, Analysis, and Assessment", Journal of Open Research Software, 14(1), 29 (2026). https://doi.org/10.5334/jors.685.', "https://moltsa.com",
+
     "2022", "R Shiny dashboard web application hosted on AWS", 'Publication: J.A. Wilson, L.J. Evitts, A. Fraile, R.E. Wilson, M.J.D. Rushton, D.T. Goddard, W.E. Lee, S.C. Middleburgh, "Predicting the Thermal Expansion of BCC High Entropy Alloys in the Mo-Nb-Ta-Ti-W System, (2022)", Journal of Physics: Energy. https://doi.org/10.1088/2515-7655/ac6f7e.', "https://Alloys.one",
 
 ) %>% 
