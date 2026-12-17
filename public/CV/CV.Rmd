@@ -43,28 +43,9 @@ tribble(
 tribble(
   
   ~ Degree, ~ Year, ~ Institution, ~ Where,
-    "Finance and Technology Manager", "2021-Present", "Medical Resource Partners","
+    "Finance and Technology Manager", "2021-Present", "Medical Resource Partners","Ran weekly payroll and client billing, ensuring candidates were paid correctly and clients were charged correctly, and handled credit control by reviewing invoices to keep aged debt low. Automated the processing of timesheets and routine processes using robotic process automation (RPA), integrated and automated processes between systems through APIs, and delivered weekly analysis of candidate and financial information with rich visualisations. Built a shift management system with R Shiny and PostgreSQL hosted on AWS, integrated with our CRM and payroll workflows, and developed a bespoke pay and bill solution integrating data with Xero and Paycircle payroll software. Automated the production of sales and self-billing invoices written in R Markdown and LaTeX, and used RSelenium for web automation to extract information and automate tasks.",
   
-  • Payroll: ensuring candidates are paid correctly and clients are charged correctly each week. 
-  
-  • Credit control: reviewing invoices and ensuring a low volume of aged-debts.
-  
-  • Robotic Process Automation (RPA): automated processing of timesheets and routine processes.
-  
-  • APIs: integrating and automating processes between systems. 
-  
-  • Data analysis: weekly insight into candidate and financial information with rich visualisation features.
-  
-  • Built a shift management system with RShiny and PostgreSQL all hosted on AWS. 
-  
-  • Built a bespoke pay and bill solution integrating data with Xero and Paycircle payroll software. 
-  
-  • Automated production of sales and self-billing invoices written in RMarkdown and LaTeX.
-  
-  • Web automation using RSelenium to extract information and automate tasks.
-  ",
-  
-  "Sales Assistant", "2016-2022", "ASDA Stores Ltd.","• Provided excellent customer service and supported inventory management.",
+  "Sales Assistant", "2016-2022", "ASDA Stores Ltd.","Provided excellent customer service and supported inventory management.",
 ) %>% 
   detailed_entries(Degree, Year, Institution, Where)
 
