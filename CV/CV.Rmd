@@ -22,7 +22,6 @@ library(tibble)
 # Overview
  * Masters graduate in Accounting and Finance (Distinction) and fully qualified Chartered Management Accountant (ACMA, CGMA).
  * Special interest in R statistical programming, RShiny dashboards, data analysis and visualisation.
- * Seeking role within a finance & accounting, data analytics, or business analyst/intelligence function. 
 
 # Education
 
@@ -30,20 +29,9 @@ library(tibble)
 
 tribble(
   ~ Degree, ~ Year, ~ Institution, ~ Where,
-  "MSc in Accounting and Finance (Distinction)", "2019", "Bangor University & Fitch Learning", "• Modules include: Financial Analysis (78%), Management Accounting (83%), Accounting Theory (81%), 
-  
-  Financial Econometrics (65%), Research Methods (71%),
-  
-  
-  Advanced Financial Reporting and Regulation (81%), International Financial Markets (64%). 
-  
-  • Summer project: Financial Research and CFA Series covering the CFA Level 1 syllabus and financial research titled 'the Role of Credit Rating Agencies' and 'Investigating the Efficient Market Hypothesis'.",
-  "BSc in Accounting and Finance (First-Class with Honours)", "2018", "Bangor University", "• Investment, Advanced Corporate Finance, Auditing, Advanced Investment Theory and Practice, 
-  
-  Corporate Risk Management, Financial Statement Analysis, Comparative Banking, Taxation, Advanced Accounting Theory and Practice, Statistical
-Methods, Company Law for Business.",
+  "MSc in Accounting and Finance (Distinction)", "2019", "Bangor University & Fitch Learning", "• Summer project: financial research on 'The Role of Credit Rating Agencies' and 'Investigating the Efficient Market Hypothesis'.",
+  "BSc in Accounting and Finance (First-Class with Honours)", "2018", "Bangor University", "",
   "A Levels: Maths, Accounts, ICT", "2015", "Birmingham Metropolitan College", "",
-  "GCSEs: 8 GCSEs A-B, including English, Maths, and Sciences", "2013", "Beamont Collegiate Academy", ""
 ) %>% 
   detailed_entries(Degree, Year, Institution, Where)
 ```
@@ -75,14 +63,7 @@ tribble(
   • Web automation using RSelenium to extract information and automate tasks.
   ",
   
-  "Sales Assistant", "2016-2022", "ASDA Stores Ltd.","• Provide excellent customer service.
-  
-  • Perpetual inventory management, stock rotation, supported product recalls, routine processes.
-  
-  • Setting up modular and promotional displays and merchandising.
-  
-  • Familiar with maintaining KRAs and general store performance metrics.
-"
+  "Sales Assistant", "2016-2022", "ASDA Stores Ltd.","• Provided excellent customer service and supported inventory management.",
 ) %>% 
   detailed_entries(Degree, Year, Institution, Where)
 
@@ -99,53 +80,35 @@ tribble(
   
     "CGMA Advanced Diploma in Management Accounting","2025", "AICPA & CIMA","",
   
-     "2020 Digital Mindset AICPA Certificate", "2020", "AICPA & CIMA","Robotic Process Automation (RPA), blockchain technology, human intelligence, data analysis theory and the future of finance.",
-  
-   "CIMA Certificate in Business Accounting", "2018", "CIMA", "Fundamentals of Business Economics, Management Accounting, Financial Accounting, Ethics, Corporate Governance and Business Law.",
-  
-  "Vulnerable person safeguarding training","2017", "Bangor University","",
+     "Digital Mindset AICPA Certificate", "2020", "AICPA & CIMA", "",
  ) %>%
    detailed_entries(Degree, Year, Institution, Where)
 ```
 
 <!-- [Verify 2020 Digital Mindset AICPA certificate](https://www.credly.com/badges/04ce8e24-971f-407b-94a0-c8b4c6f9756f/linked_in_profile) -->
 
-\newpage
 
 # Personal projects
 
 ```{r}
  tribble(
    ~ Degree, ~ Year, ~ Institution, ~ Where,
-             "2021", "Dynamic documents", "Dynamic documents written in R markdown - including this CV!", "",
-   
    "2025", "R Shiny dashboard web application hosted on AWS", 'Molten salts research tools and database in collaboration with the General Atomics Center for Transformational Nuclear Technologies of University of South Carolina.  ', "https://moltsa.com",
-   
-   
-  "2021", "R markdown blogdown site", "Example of dynamically produced articles and a resource to keep track of useful code.", "https://RoyWilson.UK",
-  
+
     "2022", "R Shiny dashboard web application hosted on AWS", 'Publication: J.A. Wilson, L.J. Evitts, A. Fraile, R.E. Wilson, M.J.D. Rushton, D.T. Goddard, W.E. Lee, S.C. Middleburgh, "Predicting the Thermal Expansion of BCC High Entropy Alloys in the Mo-Nb-Ta-Ti-W System, (2022)", Journal of Physics: Energy. https://doi.org/10.1088/2515-7655/ac6f7e.', "https://Alloys.one",
-            
-  "2009-2013", "Visual Basic / VB.NET", "Experience building GUIs in a compiled language; experience in functional programming.", "",
- ) %>% 
+
+  "2021", "R Markdown blogdown site and dynamic documents", "Personal website featuring dynamically produced articles, including this CV.", "https://RoyWilson.UK",
+) %>% 
    detailed_entries(Year, Degree, Where, Institution)
 ```
-# Professional skills
+# Technical skills
 
 ```{r}
 
  tribble(
    ~ Degree, ~ Year, ~ Institution, ~ Where,
-  "2020", "R for Data Science", "Manipulating data, statistical modelling, functional programming, and advanced graphics in R.", "Jumping Rivers RSS Accredited",
-  "2020", "PostgreSQL", "SQL fundamentals; familiarity with basic queries and aggregate functions.","Data Camp",
-"", "Microsoft Office Suite", "Including Excel and Access, familiar with data functions (e.g. pivot tables) and working with relational databases.","",
-
-"2019", "Programming Principles and Practice using Python", "Fundamental programming concepts and best practice.","Bangor Doctoral School",
-"2019", "Advanced Python", "Exceptions; libraries; documentation and unit testing; mapping and filtering; lambda functions; and additional tools.","Bangor Doctoral School",
-"2019", "Introduction to the Linux Shell", "Navigating file structures; working with files and directories; standard out, standard error and pipes; loops; conditions; and re-use through scripts.","Bangor Doctoral School",
-"", "Desire to expand on my knowledge of specialist tools for different applications","Interest in learning rapid development tools like Tableau, Alteryx, and Power BI.","",
-"", "Full clean driver's licence","",""
- ) %>%
+  "", "R / R Shiny, Python, PostgreSQL / SQL, AWS (EC2, RDS), Xero, LaTeX / R Markdown, Linux shell, Excel", "", ""
+) %>%
    detailed_entries(Year, Degree, Where, Institution)
 ```
 
