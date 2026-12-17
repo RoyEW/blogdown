@@ -51,7 +51,7 @@ Automated timesheet processing and routine tasks using robotic process automatio
 
 \\vspace{0.45em}
 
-Built a shift management system in R Shiny and PostgreSQL, hosted on AWS and integrated with our CRM and payroll workflows. Developed a bespoke pay and bill solution integrating data with Xero and Paycircle payroll software, and produced weekly analysis of candidate and financial data with rich visualisation.",
+Built a shift management system in R Shiny and PostgreSQL, hosted on AWS and integrated with our CRM and payroll workflows, and a candidate timesheet submission system, first in R Shiny and later rebuilt in Node.js and Express, which saves submitted timesheets to PostgreSQL and emails payroll a summary with a PDF. Developed a bespoke pay and bill solution integrating data with Xero and Paycircle payroll software, and produced weekly analysis of candidate and financial data with rich visualisation.",
   
   "Sales Assistant", "2016-2022", "ASDA Stores Ltd.","",
 ) %>% 
