@@ -43,11 +43,19 @@ tribble(
 tribble(
   
   ~ Degree, ~ Year, ~ Institution, ~ Where,
-    "Finance and Technology Manager", "2021-Present", "Medical Resource Partners","Ran weekly payroll and client billing, ensuring candidates were paid correctly and clients were charged correctly, and handled credit control by reviewing invoices to keep aged debt low. Automated the processing of timesheets and routine processes using robotic process automation (RPA), integrated and automated processes between systems through APIs, and delivered weekly analysis of candidate and financial information with rich visualisations. Built a shift management system with R Shiny and PostgreSQL hosted on AWS, integrated with our CRM and payroll workflows, and developed a bespoke pay and bill solution integrating data with Xero and Paycircle payroll software. Automated the production of sales and self-billing invoices written in R Markdown and LaTeX, and used RSelenium for web automation to extract information and automate tasks.",
+    "Finance and Technology Manager", "2021-Present", "Medical Resource Partners","\\hyphenpenalty=10000 \\exhyphenpenalty=10000 Managed weekly payroll and client billing, and carried out credit control, reviewing invoices to keep aged debt low.
+
+\\vspace{0.45em}
+
+Automated timesheet processing and routine tasks using robotic process automation (RPA), integrated systems through APIs, and used RSelenium for web automation. Also automated the production of sales and self-billing invoices in R Markdown and LaTeX.
+
+\\vspace{0.45em}
+
+Built a shift management system in R Shiny and PostgreSQL, hosted on AWS and integrated with our CRM and payroll workflows. Developed a bespoke pay and bill solution integrating data with Xero and Paycircle payroll software, and produced weekly analysis of candidate and financial data with rich visualisation.",
   
-  "Sales Assistant", "2016-2022", "ASDA Stores Ltd.","Provided excellent customer service and supported inventory management.",
+  "Sales Assistant", "2016-2022", "ASDA Stores Ltd.","",
 ) %>% 
-  detailed_entries(Degree, Year, Institution, Where)
+  detailed_entries(Degree, Year, Institution, Where, .protect = FALSE)
 
 ```
 
