@@ -95,7 +95,7 @@ tribble(
 
 tribble(
   ~ Degree, ~ Year, ~ Institution, ~ Where,
-  "Associate Member, Chartered Institute of Management Accountants", "", "CIMA", "",
+  "Chartered Management Accountant (ACMA, CGMA)", "2026", "CIMA", "",
   
     "CGMA Advanced Diploma in Management Accounting","2025", "Association of International Certified Professional Accountants","",
   
