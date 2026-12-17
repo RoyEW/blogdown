@@ -1,7 +1,7 @@
 ---
 name: Roy
 surname: Wilson
-position: "CGMA Adv Dip MA, MSc, BSc"
+position: "ACMA, CGMA, MSc, BSc"
 address: "Deganwy, Wales"
 phone: +44 777 617 5496
 email: "Roy@RoyWilson.UK"
@@ -20,7 +20,7 @@ library(tibble)
 ```
 
 # Overview
- * Masters graduate in Accounting and Finance (Distinction) and part-qualified accountant (CIMA).
+ * Masters graduate in Accounting and Finance (Distinction) and fully qualified Chartered Management Accountant (ACMA, CGMA).
  * Special interest in R statistical programming, RShiny dashboards, data analysis and visualisation.
  * Seeking role within a finance & accounting, data analytics, or business analyst/intelligence function. 
 
