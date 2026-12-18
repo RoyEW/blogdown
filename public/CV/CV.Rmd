@@ -7,8 +7,10 @@ phone: +44 777 617 5496
 email: "Roy@RoyWilson.UK"
 linkedin: RoyWilsonUK
 date: "`r format(Sys.time(), '%B %Y')`"
-geometry: left=1.75cm,right=1.75cm,top=2.2cm,bottom=1.0cm
+geometry: left=1.75cm,right=1.75cm,top=1.4cm,bottom=1.1cm
 output: vitae::hyndman
+header-includes:
+  - \AtBeginDocument{\pagestyle{empty}\fancypagestyle{plain}{\fancyhf{}}}
 ---
 
 ```{r setup, include=FALSE}
@@ -72,7 +74,7 @@ tribble(
   
     "CGMA Advanced Diploma in Management Accounting","2025", "Association of International Certified Professional Accountants","",
   
-     "Digital Mindset AICPA Certificate", "2020", "AICPA & CIMA", "",
+     "Digital Mindset AICPA Certificate", "2020", "AICPA & CIMA", "Robotic Process Automation (RPA), blockchain technology, human intelligence, data analysis theory and the future of finance.",
  ) %>%
    detailed_entries(Degree, Year, Institution, Where)
 ```
