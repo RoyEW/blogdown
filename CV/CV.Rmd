@@ -7,7 +7,7 @@ phone: +44 777 617 5496
 email: "Roy@RoyWilson.UK"
 linkedin: RoyWilsonUK
 date: "`r format(Sys.time(), '%B %Y')`"
-geometry: left=1.75cm,right=1.75cm,top=1.4cm,bottom=1.1cm
+geometry: left=1.75cm,right=1.75cm,top=1.4cm,bottom=1.0cm
 output: vitae::hyndman
 header-includes:
   - \AtBeginDocument{\pagestyle{empty}\fancypagestyle{plain}{\fancyhf{}}}
@@ -43,7 +43,7 @@ I built our pay and bill system, a shift booking system that replaced spreadshee
 
 I built a weekly gross margin report that management now uses as its main tool for weekly performance reviews. I trained a new finance colleague, writing a guide that is now our standard onboarding pack. Pay and invoice errors have fallen to near zero.",
   
-  "Sales Assistant", "2016-2022", "ASDA Stores Ltd.","",
+  "Sales Assistant", "2016-2022", "ASDA Stores Ltd.","Customer service, stock management and rotation, product recalls, and setting up promotional displays.",
 ) %>% 
   detailed_entries(Degree, Year, Institution, Where, .protect = FALSE)
 
@@ -100,7 +100,7 @@ tribble(
 
  tribble(
    ~ Degree, ~ Year, ~ Institution, ~ Where,
-  "", "R, R Shiny, R Markdown, Python, Node.js, Express, PostgreSQL, SQL, AWS (EC2, RDS), APIs, RSelenium, LaTeX, Linux shell, Xero, Paycircle, Excel", "", ""
+  "", "R, R Shiny, R Markdown, PostgreSQL, AWS (EC2, RDS), APIs, LaTeX, Linux shell, Xero, Paycircle, Excel", "", ""
 ) %>%
    detailed_entries(Year, Degree, Where, Institution)
 ```
