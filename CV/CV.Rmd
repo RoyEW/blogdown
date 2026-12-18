@@ -23,7 +23,7 @@ library(tibble)
 # Overview
  * Fully qualified Chartered Management Accountant (ACMA, CGMA).
  * Master's in Accounting and Finance (Distinction).
- * I enjoy working with data and building tools that make finance processes simpler.
+ * I enjoy working with data and building tools that make finance and business processes simpler.
 
 # Employment
 
