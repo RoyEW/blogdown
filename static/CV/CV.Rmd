@@ -31,15 +31,15 @@ library(tibble)
 tribble(
   
   ~ Degree, ~ Year, ~ Institution, ~ Where,
-    "Finance and Technology Manager", "2021-Present", "Medical Resource Partners","\\hyphenpenalty=10000 \\exhyphenpenalty=10000 I run the weekly payroll and client billing, making sure candidates are paid and clients are charged accurately. I also look after credit control, checking invoices so that aged debt stays low.
+    "Finance and Technology Manager", "2021-Present", "Medical Resource Partners","\\hyphenpenalty=10000 \\exhyphenpenalty=10000 I joined as a finance assistant and now manage weekly payroll, client billing and credit control. Early on, I cleared a backlog of queried invoices left unpaid from before I started. I later helped bring payroll in-house from a costly external provider, saving money and giving us more control.
 
 \\vspace{0.45em}
 
-I have automated timesheet processing and other routine tasks, linked our systems so data passes between them without manual re-keying, and automated parts of our web-based work. I also set up the automatic production of sales and self-billing invoices.
+I built our pay and bill system, a shift booking system that replaced spreadsheets and manual confirmation emails, and online timesheet submission for candidates. I also replaced a costly third-party survey tool with our own.
 
 \\vspace{0.45em}
 
-I built the shift management system we use, which connects to our CRM and payroll workflows, and a timesheet system where candidates submit their hours online. It stores each submission and emails payroll a summary with a PDF. I also built a pay and bill tool that pulls data through to our payroll and accounting software, and I produce a weekly analysis of candidate and financial data.",
+I built a weekly gross margin report that management now uses as its main tool for weekly performance reviews. I trained a new finance colleague, writing a guide that is now our standard onboarding pack. Pay and invoice errors have fallen to near zero.",
   
   "Sales Assistant", "2016-2022", "ASDA Stores Ltd.","",
 ) %>% 
