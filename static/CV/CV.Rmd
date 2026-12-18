@@ -22,20 +22,7 @@ library(tibble)
 # Overview
  * Fully qualified Chartered Management Accountant (ACMA, CGMA).
  * Master's in Accounting and Finance (Distinction).
- * Interests in R statistical programming, RShiny dashboards, data analysis and visualisation.
-
-# Education
-
-```{r}
-
-tribble(
-  ~ Degree, ~ Year, ~ Institution, ~ Where,
-  "MSc in Accounting and Finance (Distinction)", "2019", "Bangor University & Fitch Learning", "• Summer project: financial research on 'The Role of Credit Rating Agencies' and 'Investigating the Efficient Market Hypothesis'.",
-  "BSc in Accounting and Finance (First-Class with Honours)", "2018", "Bangor University", "",
-  "A Levels: Maths, Accounts, ICT", "2015", "Birmingham Metropolitan College", "",
-) %>% 
-  detailed_entries(Degree, Year, Institution, Where)
-```
+ * I enjoy working with data and building tools that make finance processes simpler.
 
 # Employment
 
@@ -43,20 +30,33 @@ tribble(
 tribble(
   
   ~ Degree, ~ Year, ~ Institution, ~ Where,
-    "Finance and Technology Manager", "2021-Present", "Medical Resource Partners","\\hyphenpenalty=10000 \\exhyphenpenalty=10000 Managed weekly payroll and client billing, and carried out credit control, reviewing invoices to keep aged debt low.
+    "Finance and Technology Manager", "2021-Present", "Medical Resource Partners","\\hyphenpenalty=10000 \\exhyphenpenalty=10000 I run the weekly payroll and client billing, making sure candidates are paid and clients are charged accurately. I also look after credit control, checking invoices so that aged debt stays low.
 
 \\vspace{0.45em}
 
-Automated timesheet processing and routine tasks using robotic process automation (RPA), integrated systems through APIs, and used RSelenium for web automation. Also automated the production of sales and self-billing invoices in R Markdown and LaTeX.
+I have automated timesheet processing and other routine tasks, linked our systems so data passes between them without manual re-keying, and automated parts of our web-based work. I also set up the automatic production of sales and self-billing invoices.
 
 \\vspace{0.45em}
 
-Built a shift management system in R Shiny and PostgreSQL, hosted on AWS and integrated with our CRM and payroll workflows, and a candidate timesheet submission system, first in R Shiny and later rebuilt in Node.js and Express, which saves submitted timesheets to PostgreSQL and emails payroll a summary with a PDF. Developed a bespoke pay and bill solution integrating data with Xero and Paycircle payroll software, and produced weekly analysis of candidate and financial data with rich visualisation.",
+I built the shift management system we use, which connects to our CRM and payroll workflows, and a timesheet system where candidates submit their hours online. It stores each submission and emails payroll a summary with a PDF. I also built a pay and bill tool that pulls data through to our payroll and accounting software, and I produce a weekly analysis of candidate and financial data.",
   
   "Sales Assistant", "2016-2022", "ASDA Stores Ltd.","",
 ) %>% 
   detailed_entries(Degree, Year, Institution, Where, .protect = FALSE)
 
+```
+
+# Education
+
+```{r}
+
+tribble(
+  ~ Degree, ~ Year, ~ Institution, ~ Where,
+  "MSc in Accounting and Finance (Distinction)", "2019", "Bangor University & Fitch Learning", "Summer project: financial research on 'The Role of Credit Rating Agencies' and 'Investigating the Efficient Market Hypothesis'.",
+  "BSc in Accounting and Finance (First-Class with Honours)", "2018", "Bangor University", "",
+  "A Levels: Maths, Accounts, ICT", "2015", "Birmingham Metropolitan College", "",
+) %>% 
+  detailed_entries(Degree, Year, Institution, Where)
 ```
 
 # Professional qualifications and awards
@@ -83,9 +83,9 @@ tribble(
 ```{r}
  tribble(
    ~ Degree, ~ Year, ~ Institution, ~ Where,
-   "2025", "R Shiny dashboard web application hosted on AWS", 'Molten salts research tools and database in collaboration with the General Atomics Center for Transformational Nuclear Technologies of University of South Carolina. Publication: J.A. Wilson, R.E. Wilson, L.M. Eaton, E.L. Baker, Z.K. Gardiner, J. Paz Soldan Palma, J. Schorne-Pinto, P. Wisesa, T.M. Besmann, "MOLTSA: An R Shiny Platform for Molten-Salt Thermochemical Data Management, Analysis, and Assessment", Journal of Open Research Software, 14(1), 29 (2026). https://doi.org/10.5334/jors.685.', "https://moltsa.com",
+   "2025", "Web application", 'Molten salts research tools and database in collaboration with the General Atomics Center for Transformational Nuclear Technologies of University of South Carolina. Publication: J.A. Wilson, R.E. Wilson, L.M. Eaton, E.L. Baker, Z.K. Gardiner, J. Paz Soldan Palma, J. Schorne-Pinto, P. Wisesa, T.M. Besmann, "MOLTSA: An R Shiny Platform for Molten-Salt Thermochemical Data Management, Analysis, and Assessment", Journal of Open Research Software, 14(1), 29 (2026). https://doi.org/10.5334/jors.685.', "https://moltsa.com",
 
-    "2022", "R Shiny dashboard web application hosted on AWS", 'Publication: J.A. Wilson, L.J. Evitts, A. Fraile, R.E. Wilson, M.J.D. Rushton, D.T. Goddard, W.E. Lee, S.C. Middleburgh, "Predicting the Thermal Expansion of BCC High Entropy Alloys in the Mo-Nb-Ta-Ti-W System, (2022)", Journal of Physics: Energy. https://doi.org/10.1088/2515-7655/ac6f7e.', "https://alloys.one",
+    "2022", "Web application", 'Publication: J.A. Wilson, L.J. Evitts, A. Fraile, R.E. Wilson, M.J.D. Rushton, D.T. Goddard, W.E. Lee, S.C. Middleburgh, "Predicting the Thermal Expansion of BCC High Entropy Alloys in the Mo-Nb-Ta-Ti-W System, (2022)", Journal of Physics: Energy. https://doi.org/10.1088/2515-7655/ac6f7e.', "https://alloys.one",
 
 ) %>% 
    detailed_entries(Year, Degree, Where, Institution)
@@ -96,7 +96,7 @@ tribble(
 
  tribble(
    ~ Degree, ~ Year, ~ Institution, ~ Where,
-  "", "R / R Shiny, Python, PostgreSQL / SQL, AWS (EC2, RDS), Xero, LaTeX / R Markdown, Linux shell, Excel", "", ""
+  "", "R, R Shiny, R Markdown, Python, Node.js, Express, PostgreSQL, SQL, AWS (EC2, RDS), APIs, RSelenium, LaTeX, Linux shell, Xero, Paycircle, Excel", "", ""
 ) %>%
    detailed_entries(Year, Degree, Where, Institution)
 ```
