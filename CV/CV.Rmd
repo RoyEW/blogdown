@@ -100,7 +100,7 @@ tribble(
 
  tribble(
    ~ Degree, ~ Year, ~ Institution, ~ Where,
-  "", "R, R Shiny, R Markdown, PostgreSQL, AWS (EC2, RDS), APIs, LaTeX, Linux shell, Xero, Paycircle, Excel", "", ""
+  "", "R, R Shiny, R Markdown, PostgreSQL, AWS (EC2, RDS), APIs, Linux shell, Xero, Paycircle, Excel", "", ""
 ) %>%
    detailed_entries(Year, Degree, Where, Institution)
 ```
