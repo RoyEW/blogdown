@@ -7,6 +7,7 @@ phone: +44 777 617 5496
 email: "Roy@RoyWilson.UK"
 linkedin: RoyWilsonUK
 date: "`r format(Sys.time(), '%B %Y')`"
+geometry: left=1.75cm,right=1.75cm,top=2.2cm,bottom=1.4cm
 output: vitae::hyndman
 ---
 
@@ -55,6 +56,7 @@ tribble(
   "MSc in Accounting and Finance (Distinction)", "2019", "Bangor University & Fitch Learning", "Summer project: financial research on 'The Role of Credit Rating Agencies' and 'Investigating the Efficient Market Hypothesis'.",
   "BSc in Accounting and Finance (First-Class with Honours)", "2018", "Bangor University", "",
   "A Levels: Maths, Accounts, ICT", "2015", "Birmingham Metropolitan College", "",
+  "GCSEs: 8 GCSEs A-B, including English, Maths, and Sciences", "2013", "Beamont Collegiate Academy", ""
 ) %>% 
   detailed_entries(Degree, Year, Institution, Where)
 ```
