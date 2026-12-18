@@ -53,7 +53,7 @@ I built a weekly gross margin report that management now uses as its main tool f
 
 tribble(
   ~ Degree, ~ Year, ~ Institution, ~ Where,
-  "MSc in Accounting and Finance (Distinction)", "2019", "Bangor University & Fitch Learning", "Summer project: financial research on 'The Role of Credit Rating Agencies' and 'Investigating the Efficient Market Hypothesis'.",
+  "MSc in Accounting and Finance (Distinction)", "2019", "Bangor University & Fitch Learning", "Project: financial research on 'The Role of Credit Rating Agencies' and 'Investigating the Efficient Market Hypothesis'.",
   "BSc in Accounting and Finance (First-Class with Honours)", "2018", "Bangor University", "",
   "A Levels: Maths, Accounts, ICT", "2015", "Birmingham Metropolitan College", "",
   "GCSEs: 8 GCSEs A-B, including English, Maths, and Sciences", "2013", "Beamont Collegiate Academy", ""
